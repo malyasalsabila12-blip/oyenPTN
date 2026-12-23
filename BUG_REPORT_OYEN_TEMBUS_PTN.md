@@ -18,15 +18,19 @@
 
 | Severity | Jumlah | ID Bug |
 | --- | :---: | --- |
-| **Critical** | 4 | BUG-02, BUG-03, BUG-05, BUG-06 |
-| **Medium** | 3 | BUG-01, BUG-04, BUG-07 |
+| **Critical** | 2 | BUG-01, BUG-03 |
+| **High** | 3 | BUG-02, BUG-05, BUG-06 |
+| **Medium** | 1 | BUG-07 |
+| **Low** | 1 | BUG-04 |
 | **Total** | **7** | |
 
 ### Berdasarkan Priority
 
 | Priority | Jumlah | ID Bug |
 | --- | :---: | --- |
-| **P1** | 7 | BUG-01, BUG-02, BUG-03, BUG-04, BUG-05, BUG-06, BUG-07 |
+| **P1** | 4 | BUG-01, BUG-03, BUG-05, BUG-06 |
+| **P2** | 2 | BUG-02, BUG-07 |
+| **P3** | 1 | BUG-04 |
 | **Total** | **7** | |
 
 ---
@@ -35,13 +39,13 @@
 
 | ID | Judul | Modul / Halaman | Severity | Priority | Frekuensi | Evidence |
 | --- | --- | --- | :---: | :---: | --- | --- |
-| **BUG-01** | Production – Mulai scan skill – Registrasi | Registrasi | Medium | P1 | Every time / 3 of 5 tries / once | [Video](./evidence/bug01_mulai_scan_skill.mp4) |
-| **BUG-02** | Production – Cari materi UTBK-SNBT – Exercise | Exercise | Critical | P1 | Every time | [Video](./evidence/bug02_cari_materi_exercise.mp4) |
+| **BUG-01** | Production – Mulai scan skill – Registrasi | Registrasi | Critical | P1 | Every time | [Video](./evidence/bug01_mulai_scan_skill.mp4) |
+| **BUG-02** | Production – Cari materi UTBK-SNBT – Exercise | Exercise | High | P2 | Every time | [Video](./evidence/bug02_cari_materi_exercise.mp4) |
 | **BUG-03** | Production – Berlangganan premium – Premium | Premium | Critical | P1 | Every time | [Video](./evidence/bug03_berlangganan_premium.mp4) |
-| **BUG-04** | Production – Bahasa yang tidak konsisten – Semua bagian mobile | Semua bagian mobile | Medium | P1 | Every time | [Video](./evidence/bug04_bahasa_tidak_konsisten.mp4) |
-| **BUG-05** | Production – Ketentuan angkatan yang dapat mengikuti UTBK – Registrasi | Registrasi | Critical | P1 | Once | [Screenshot](./evidence/bug05_tahun_kelulusan.jpeg) |
-| **BUG-06** | Production – Target Kampus – Beranda | Beranda | Critical | P1 | Every time | [Video](./evidence/bug06_target_kampus.mp4) |
-| **BUG-07** | Production – Mapping misi terlewat – Beranda | Beranda | Medium | P1 | Once | [Video](./evidence/bug07_mapping_misi_terlewat.mp4) |
+| **BUG-04** | Production – Bahasa yang tidak konsisten – Semua bagian mobile | Semua bagian mobile | Low | P3 | Every time | [Video](./evidence/bug04_bahasa_tidak_konsisten.mp4) |
+| **BUG-05** | Production – Ketentuan angkatan yang dapat mengikuti UTBK – Registrasi | Registrasi | High | P1 | Every time | [Screenshot](./evidence/bug05_tahun_kelulusan.jpeg) |
+| **BUG-06** | Production – Target Kampus – Beranda | Beranda | High | P1 | Every time | [Video](./evidence/bug06_target_kampus.mp4) |
+| **BUG-07** | Production – Mapping misi terlewat – Beranda | Beranda | Medium | P2 | Once | [Video](./evidence/bug07_mapping_misi_terlewat.mp4) |
 
 ---
 
@@ -52,10 +56,10 @@
 - **Title:** Production – Mulai scan skill – Registrasi
 - **Environment:** Mobile app (Realme 5 pro)
 - **Account:** `slsabilatami10@gmail.com`
-- **Severity:** Medium
+- **Severity:** Critical
 - **Priority:** P1
 - **Related test:** -
-- **How often:** Every time / 3 of 5 tries / once
+- **How often:** Every time
 
 **Steps to reproduce:**
 1. Buka mobile app.
@@ -79,8 +83,8 @@ Ketika mengklik ikon, tidak ada respon apapun.
 - **Title:** Production – Cari materi UTBK-SNBT – Exercise
 - **Environment:** Mobile app (Realme 5 pro)
 - **Account:** `slsabilatami10@gmail.com`
-- **Severity:** Critical
-- **Priority:** P1
+- **Severity:** High
+- **Priority:** P2
 - **Related test:** -
 - **How often:** Every time
 
@@ -133,8 +137,8 @@ Tidak ada informasi daftar harga dan paket apapun; muncul pesan `"Paket tidak da
 - **Title:** Production – Bahasa yang tidak konsisten – Semua bagian mobile
 - **Environment:** Mobile app (Realme 5 pro)
 - **Account:** `slsabilatami10@gmail.com`
-- **Severity:** Medium
-- **Priority:** P1
+- **Severity:** Low
+- **Priority:** P3
 - **Related test:** -
 - **How often:** Every time
 
@@ -158,10 +162,10 @@ Terdapat inkonsistensi bahasa (pencampuran Bahasa Indonesia dan Bahasa Inggris) 
 - **Title:** Production – Ketentuan angkatan yang dapat mengikuti UTBK – Registrasi
 - **Environment:** Mobile app (Realme 5 pro)
 - **Account:** `slsabilatami10@gmail.com`
-- **Severity:** Critical
+- **Severity:** High
 - **Priority:** P1
 - **Related test:** -
-- **How often:** Once
+- **How often:** Every time
 
 **Steps to reproduce:**
 1. Buka mobile app.
@@ -186,7 +190,7 @@ Tahun kelulusan yang ditampilkan memuat tahun **2024, 2025, dan 2026**.
 - **Title:** Production – Target Kampus – Beranda
 - **Environment:** Mobile app (Realme 5 pro)
 - **Account:** `slsabilatami10@gmail.com`
-- **Severity:** Critical
+- **Severity:** High
 - **Priority:** P1
 - **Related test:** -
 - **How often:** Every time
@@ -214,7 +218,7 @@ Menampilkan informasi terkait berapa lama lagi hari-H UTBK dan target belajar, b
 - **Environment:** Mobile app (Realme 5 pro)
 - **Account:** `harfymalya@gmail.com`
 - **Severity:** Medium
-- **Priority:** P1
+- **Priority:** P2
 - **Related test:** -
 - **How often:** Once
 
@@ -237,12 +241,13 @@ Ada mapping 2 hari yang terlewat.
 
 ## 5. Rekomendasi Prioritas Perbaikan
 
-1. **Critical / P1 (Prioritas Utama):**
-   - **Monetisasi — Berlangganan Premium (BUG-03):** Perbaiki pemuatan informasi daftar harga dan paket pada halaman Premium agar tidak menampilkan `"Paket tidak dapat dimuat"`.
-   - **Registrasi — Ketentuan Tahun Kelulusan UTBK (BUG-05):** Perbarui daftar pilihan tahun kelulusan pada alur registrasi dari `2024, 2025, 2026` menjadi `2025, 2026, 2027` sesuai ketentuan angkatan UTBK.
-   - **Exercise — Pencarian Materi UTBK-SNBT (BUG-02):** Perbaiki kolom pencarian `"Cari materi UTBK/SNBT"` agar menerima input teks dan menampilkan huruf saat diketik.
-   - **Beranda — Target Kampus (BUG-06):** Perbaiki navigasi/tampilan saat mengklik bagian Target Kampus di Beranda agar menampilkan atau memungkinkan perubahan informasi kampus target.
-2. **Medium / P1 (Prioritas Lanjutan):**
-   - **Registrasi — Mulai Skill Scan (BUG-01):** Perbaiki aksi klik pada bagian terakhir Skill Scan agar pengguna diarahkan ke halaman daftar.
-   - **Lokalisasi Bahasa (BUG-04):** Lakukan standarisasi penggunaan bahasa yang konsisten di seluruh fitur aplikasi mobile (termasuk Exercise, Premium, dan Insight).
-   - **Beranda — Mapping Misi Terlewat (BUG-07):** Perbaiki logika sinkronisasi tanggal/status pada mapping perjalanan agar tidak langsung menandai misi terlewat (2 hari) saat pengguna baru login kembali.
+1. **P1 (Prioritas Utama — Immediate Fix / Hotfix):**
+   - **Registrasi — Mulai Skill Scan (BUG-01, Critical):** Perbaiki aksi klik pada bagian terakhir Skill Scan agar pengguna baru dapat melanjutkan ke halaman daftar (*onboarding blocker*).
+   - **Monetisasi — Berlangganan Premium (BUG-03, Critical):** Perbaiki pemuatan informasi daftar harga dan paket pada halaman Premium agar tidak menampilkan `"Paket tidak dapat dimuat"` (*revenue blocker*).
+   - **Registrasi — Ketentuan Tahun Kelulusan UTBK (BUG-05, High):** Perbarui daftar pilihan tahun kelulusan pada alur registrasi dari `2024, 2025, 2026` menjadi `2025, 2026, 2027` sesuai ketentuan angkatan UTBK.
+   - **Beranda — Target Kampus (BUG-06, High):** Perbaiki navigasi/tampilan saat mengklik bagian Target Kampus di Beranda agar menampilkan atau memungkinkan perubahan informasi kampus target.
+2. **P2 (Prioritas Menengah — Sprint / Rilis Berikutnya):**
+   - **Exercise — Pencarian Materi UTBK-SNBT (BUG-02, High):** Perbaiki kolom pencarian `"Cari materi UTBK/SNBT"` agar menerima input teks dan menampilkan huruf saat diketik.
+   - **Beranda — Mapping Misi Terlewat (BUG-07, Medium):** Perbaiki logika sinkronisasi tanggal/status pada mapping perjalanan agar tidak menandai misi terlewat (2 hari) saat pengguna baru login kembali.
+3. **P3 (Prioritas Rendah — Backlog):**
+   - **Lokalisasi Bahasa (BUG-04, Low):** Lakukan standarisasi penggunaan bahasa yang konsisten di seluruh fitur aplikasi mobile (termasuk Exercise, Premium, dan Insight).

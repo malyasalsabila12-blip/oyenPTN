@@ -30,7 +30,7 @@ oyenPTN/
 | **Environment** | Production — Mobile App (Android) |
 | **Perangkat** | Realme 5 Pro (`RMX1971`) |
 | **Akun Pengujian** | `slsabilatami10@gmail.com` (BUG-01 s.d. BUG-06), `harfymalya@gmail.com` (BUG-07) |
-| **Total Temuan** | **7 Bug** (`4 Critical`, `3 Medium` — seluruhnya `P1`) |
+| **Total Temuan** | **7 Bug** (`2 Critical`, `3 High`, `1 Medium`, `1 Low` — `4 P1`, `2 P2`, `1 P3`) |
 
 ---
 
@@ -38,20 +38,20 @@ oyenPTN/
 
 | ID | Judul | Modul | Severity | Priority | Frekuensi | Evidence |
 | --- | --- | --- | :---: | :---: | --- | --- |
-| [**BUG-01**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-01) | Production – Mulai scan skill – Registrasi | Registrasi | Medium | P1 | Every time / 3 of 5 tries / once | [Video](./evidence/bug01_mulai_scan_skill.mp4) |
-| [**BUG-02**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-02) | Production – Cari materi UTBK-SNBT – Exercise | Exercise | Critical | P1 | Every time | [Video](./evidence/bug02_cari_materi_exercise.mp4) |
+| [**BUG-01**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-01) | Production – Mulai scan skill – Registrasi | Registrasi | Critical | P1 | Every time | [Video](./evidence/bug01_mulai_scan_skill.mp4) |
+| [**BUG-02**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-02) | Production – Cari materi UTBK-SNBT – Exercise | Exercise | High | P2 | Every time | [Video](./evidence/bug02_cari_materi_exercise.mp4) |
 | [**BUG-03**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-03) | Production – Berlangganan premium – Premium | Premium | Critical | P1 | Every time | [Video](./evidence/bug03_berlangganan_premium.mp4) |
-| [**BUG-04**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-04) | Production – Bahasa yang tidak konsisten – Semua bagian mobile | Semua bagian mobile | Medium | P1 | Every time | [Video](./evidence/bug04_bahasa_tidak_konsisten.mp4) |
-| [**BUG-05**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-05) | Production – Ketentuan angkatan yang dapat mengikuti UTBK – Registrasi | Registrasi | Critical | P1 | Once | [Screenshot](./evidence/bug05_tahun_kelulusan.jpeg) |
-| [**BUG-06**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-06) | Production – Target Kampus – Beranda | Beranda | Critical | P1 | Every time | [Video](./evidence/bug06_target_kampus.mp4) |
-| [**BUG-07**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-07) | Production – Mapping misi terlewat – Beranda | Beranda | Medium | P1 | Once | [Video](./evidence/bug07_mapping_misi_terlewat.mp4) |
+| [**BUG-04**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-04) | Production – Bahasa yang tidak konsisten – Semua bagian mobile | Semua bagian mobile | Low | P3 | Every time | [Video](./evidence/bug04_bahasa_tidak_konsisten.mp4) |
+| [**BUG-05**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-05) | Production – Ketentuan angkatan yang dapat mengikuti UTBK – Registrasi | Registrasi | High | P1 | Every time | [Screenshot](./evidence/bug05_tahun_kelulusan.jpeg) |
+| [**BUG-06**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-06) | Production – Target Kampus – Beranda | Beranda | High | P1 | Every time | [Video](./evidence/bug06_target_kampus.mp4) |
+| [**BUG-07**](./BUG_REPORT_OYEN_TEMBUS_PTN.md#bug-07) | Production – Mapping misi terlewat – Beranda | Beranda | Medium | P2 | Once | [Video](./evidence/bug07_mapping_misi_terlewat.mp4) |
 
 ---
 
 ## Distribusi Severity & Priority
 
-- **Severity:** `Critical` (**4** — BUG-02, BUG-03, BUG-05, BUG-06) · `Medium` (**3** — BUG-01, BUG-04, BUG-07)
-- **Priority:** `P1` (**7** — seluruh temuan membutuhkan perhatian prioritas tinggi)
+- **Severity:** `Critical` (**2** — BUG-01, BUG-03) · `High` (**3** — BUG-02, BUG-05, BUG-06) · `Medium` (**1** — BUG-07) · `Low` (**1** — BUG-04)
+- **Priority:** `P1` (**4** — BUG-01, BUG-03, BUG-05, BUG-06) · `P2` (**2** — BUG-02, BUG-07) · `P3` (**1** — BUG-04)
 
 ---
 
