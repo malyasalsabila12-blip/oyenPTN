@@ -1,0 +1,7 @@
+# Ignore temporary / unrelated exploratory screenshots
+evidence/*.png
+evidence/Bug
+
+# OS generated files
+Thumbs.db
+.DS_Store
