@@ -1,4 +1,4 @@
-# Oyen Tembus PTN — QA Bug Report & Onboarding Test Cases
+# Oyen Tembus PTN — QA Test Case and Bug Report
 
 Dokumentasi hasil pengujian **Manual & Automation QA (*Quality Assurance*)** pada aplikasi mobile **Oyen Tembus PTN** (`v1.0.0`, `versionCode=7`) di environment **Production (Android)**. Repositori ini memuat laporan **Test Case Onboarding, Sign-Up & Login (`TC-ONB-001` s.d. `TC-ONB-030`)**, laporan **25 temuan bug (`BUG-01` s.d. `BUG-25`)** lengkap dengan klasifikasi *Severity & Priority*, langkah reproduksi, saran investigasi teknis, serta bukti tangkapan layar dan rekaman layar.
 
