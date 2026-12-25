@@ -2,6 +2,9 @@
 evidence/*.png
 evidence/Bug
 
+# Ignore local PRD review document (not to be pushed)
+PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md
+
 # OS generated files
 Thumbs.db
 .DS_Store

@@ -1,10 +1,10 @@
-# Oyen Tembus PTN — QA Bug Report & PRD Compliance Audit
+# Oyen Tembus PTN — QA Bug Report & Onboarding Test Cases
 
-Dokumentasi hasil pengujian **Manual QA (*Quality Assurance*)** dan **Audit Kepatuhan PRD (*PRD Compliance Audit*)** pada aplikasi mobile **Oyen Tembus PTN** (`v1.0.0`, `versionCode=7`) di environment **Production (Android)**. Repositori ini memuat ringkasan eksekutif, klasifikasi *Severity & Priority*, langkah reproduksi terstruktur untuk seluruh **25 temuan bug (`BUG-01` s.d. `BUG-25`)**, analisis kesesuaian terhadap PRD v1.0, saran investigasi teknis, serta bukti rekaman layar dan tangkapan layar.
+Dokumentasi hasil pengujian **Manual & Automation QA (*Quality Assurance*)** pada aplikasi mobile **Oyen Tembus PTN** (`v1.0.0`, `versionCode=7`) di environment **Production (Android)**. Repositori ini memuat laporan **Test Case Onboarding, Sign-Up & Login (`TC-ONB-001` s.d. `TC-ONB-030`)**, laporan **25 temuan bug (`BUG-01` s.d. `BUG-25`)** lengkap dengan klasifikasi *Severity & Priority*, langkah reproduksi, saran investigasi teknis, serta bukti tangkapan layar dan rekaman layar.
 
 > 📄 **Dokumen Utama:**
+> - [**ONBOARDING_TC.md**](./ONBOARDING_TC.md) — Laporan Test Case Onboarding, Sign-Up & Login (*30 Test Cases*: `TC-ONB-001` s.d. `TC-ONB-030` · `20 PASS` · `5 FAIL` · `5 NOT EXECUTED` · `60 screenshot evidence`)
 > - [**BUG_REPORT_OYEN_TEMBUS_PTN.md**](./BUG_REPORT_OYEN_TEMBUS_PTN.md) — Laporan Lengkap QA Bug Report (`BUG-01` s.d. `BUG-25`)
-> - [**PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md**](./PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md) — Laporan Audit Kepatuhan PRD v1.0 & Korelasi Bug QA
 
 ---
 
@@ -15,12 +15,12 @@ Dokumentasi hasil pengujian **Manual QA (*Quality Assurance*)** dan **Audit Kepa
 | **Aplikasi** | Oyen Tembus PTN (`ai.oyentembusptn.app`, v1.0.0 / `versionCode=7`) |
 | **Environment** | Production — Mobile App (Android) |
 | **Perangkat Uji** | Realme 5 Pro (`RMX1971`, `1080×2340`) & Android (Wireless Debug) |
-| **Periode Pengujian** | 23–24 Desember 2026 |
-| **Akun Pengujian** | `slsabilatami10@gmail.com` (`BUG-01`–`BUG-06`, `BUG-15`–`BUG-25`)<br>`harfymalya@gmail.com` (`BUG-07`)<br>`malyasalsabila12@gmail.com` (`BUG-08`–`BUG-14`) |
-| **Total Temuan Bug** | **25 Bug** (`17/25` lengkap dengan evidence di repositori · `8/25` *pending upload*) |
+| **Periode Pengujian** | 23–25 Desember 2026 |
+| **Akun Pengujian** | `slsabilatami10@gmail.com` (`BUG-01`–`BUG-06`, `BUG-15`–`BUG-25`, Onboarding Automation)<br>`harfymalya@gmail.com` (`BUG-07`)<br>`malyasalsabila12@gmail.com` (`BUG-08`–`BUG-14`) |
+| **Onboarding Test Cases** | **30 TC** (`25 Executed`: `20 PASS`, `5 FAIL` / 5 temuan baru + `BUG-01` terkonfirmasi Fixed · `60 PNG evidence`) |
+| **Total Temuan Bug Manual** | **25 Bug** (`17/25` lengkap dengan evidence di repositori · `8/25` *pending upload*) |
 | **Distribusi Severity** | 🔴 Critical (**3**) · 🟠 High (**13**) · 🟡 Medium (**7**) · 🟢 Low (**2**) |
 | **Distribusi Priority** | **P1** (**7**) · **P2** (**16**) · **P3** (**2**) |
-| **Status Kepatuhan PRD** | ⚠️ **Partially Compliant** (~75–80% kesesuaian struktural · belum siap rilis penuh) |
 
 ---
 
@@ -28,8 +28,8 @@ Dokumentasi hasil pengujian **Manual QA (*Quality Assurance*)** dan **Audit Kepa
 
 | Dokumen | Fokus & Cakupan |
 | --- | --- |
+| [**ONBOARDING_TC.md**](./ONBOARDING_TC.md) | Laporan **Test Case Onboarding, Sign-Up & Login** berisi **30 Test Cases (`TC-ONB-001`–`TC-ONB-030`)** mencakup *Positive, Negative, Boundary, Edge,* dan *Regression*, lengkap dengan hasil eksekusi automation di perangkat Android fisik, 5 temuan bug baru (`NEW-BUG-01`–`NEW-BUG-05`), dan 60 tautan screenshot di [`evidence/onboarding/`](./evidence/onboarding/). |
 | [**BUG_REPORT_OYEN_TEMBUS_PTN.md**](./BUG_REPORT_OYEN_TEMBUS_PTN.md) | Laporan standar QA berisi Ringkasan Eksekutif, Informasi Pengujian, Statistik Severity/Priority/Modul, Tabel Ringkas, Detail Reproduksi 25 Bug (`BUG-01`–`BUG-25`), Rekomendasi Prioritas Perbaikan, dan Kriteria Klasifikasi. |
-| [**PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md**](./PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md) | Audit kesesuaian aplikasi live terhadap **PRD Oyen Tembus PTN v1.0 (114 halaman)** mencakup 10 modul utama, 11 fitur tambahan, matriks korelasi 25 Bug QA, gap spesifikasi Produk vs Engineering, dan rencana aksi perbaikan. |
 
 ---
 
@@ -37,10 +37,11 @@ Dokumentasi hasil pengujian **Manual QA (*Quality Assurance*)** dan **Audit Kepa
 
 ```text
 OyenPTN/
-├── README.md                                                     # Ringkasan repositori, metrik, tabel 25 bug, & standar bug report
+├── README.md                                                     # Ringkasan repositori, metrik, tabel bug, & panduan akses laporan
+├── ONBOARDING_TC.md                                              # Laporan 30 Test Cases Onboarding, Sign-Up & Login (TC-ONB-001 s.d. TC-ONB-030)
 ├── BUG_REPORT_OYEN_TEMBUS_PTN.md                                 # Laporan lengkap QA Bug Report (BUG-01 s.d. BUG-25)
-├── PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md                      # Laporan Audit Kepatuhan PRD v1.0 & korelasi 25 bug
-└── evidence/                                                     # Bukti video (.mp4) & screenshot (.jpeg) terverifikasi (17 berkas)
+└── evidence/
+    ├── onboarding/                                               # 60 screenshot evidence terverifikasi untuk ONBOARDING_TC.md (01 s.d. 60)
     ├── bug01_mulai_scan_skill.mp4                                # Evidence BUG-01 — Tombol Skill Scan tidak merespon (Registrasi)
     ├── bug02_cari_materi_exercise.mp4                            # Evidence BUG-02 — Pencarian materi tidak menerima input (Exercise)
     ├── bug03_berlangganan_premium.mp4                            # Evidence BUG-03 — Paket langganan Premium gagal dimuat (Premium)
@@ -121,7 +122,7 @@ Untuk menjaga konsistensi dan kejelasan laporan QA di repositori ini, setiap tem
 
 ## Cara Mengakses Laporan & Evidence
 
-1. Buka [**BUG_REPORT_OYEN_TEMBUS_PTN.md**](./BUG_REPORT_OYEN_TEMBUS_PTN.md) untuk membaca ringkasan eksekutif, distribusi statistik, detail reproduksi 25 bug, saran investigasi teknis, serta rencana prioritas perbaikan.
-2. Buka [**PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md**](./PRD_COMPLIANCE_REPORT_OYEN_TEMBUS_PTN.md) untuk melihat hasil audit kesesuaian terhadap PRD v1.0 beserta korelasi tiap bug terhadap persyaratan produk.
+1. Buka [**ONBOARDING_TC.md**](./ONBOARDING_TC.md) untuk melihat laporan lengkap **30 Test Cases Onboarding, Sign-Up & Login (`TC-ONB-001`–`TC-ONB-030`)** beserta 60 screenshot evidence di [`evidence/onboarding/`](./evidence/onboarding/).
+2. Buka [**BUG_REPORT_OYEN_TEMBUS_PTN.md**](./BUG_REPORT_OYEN_TEMBUS_PTN.md) untuk membaca ringkasan eksekutif, distribusi statistik, detail reproduksi 25 bug, saran investigasi teknis, serta rencana prioritas perbaikan.
 3. Klik tautan pada kolom **ID** di tabel ringkasan untuk langsung melompat ke detail bug terkait.
-4. Klik tautan pada kolom **Evidence** untuk membuka tangkapan layar (`.jpeg`) atau rekaman layar (`.mp4`) dari folder [`evidence/`](./evidence).
+4. Klik tautan pada kolom **Evidence** untuk membuka tangkapan layar (`.png`/`.jpeg`) atau rekaman layar (`.mp4`) dari folder [`evidence/`](./evidence).
